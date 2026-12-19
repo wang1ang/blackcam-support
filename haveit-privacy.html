@@ -50,7 +50,7 @@
     <section>
       <h2>你的数据存在哪里</h2>
       <ul>
-        <li><strong>本机</strong>：物品、文件夹、标签、照片及其识别结果，以及默认货币等设置。</li>
+        <li><strong>本机</strong>：物品、文件夹、标签、照片及其识别结果、每件物品的添加地点，以及默认货币等设置。</li>
         <li><strong>你自己的 iCloud</strong>：如果设备登录了 iCloud，上述物品数据会通过 Apple 的 CloudKit 同步到你 iCloud 账户的私有数据库，用于在你的设备之间同步。这部分数据由 Apple 按其隐私政策保管，开发者无法访问。</li>
       </ul>
       <p>删除本应用会移除本机数据。要删除 iCloud 中的数据，请前往“设置 › Apple 账户 › iCloud › 管理账户储存空间”。</p>
@@ -62,9 +62,15 @@
     </section>
 
     <section>
+      <h2>位置</h2>
+      <p>新建物品时，本应用会记下这件物品是在哪里添加的，用于在地图上显示：如果照片是从相册选的、并带有拍摄地点，就用照片里的地点；否则在你允许“使用 App 期间”访问位置的前提下，用当时的大致位置（约百米精度）。本应用只在新建物品时取一次位置，不持续跟踪，也不在后台定位。</p>
+      <p>位置和其他物品数据一样，只存在本机和你自己的 iCloud 私有数据库中，开发者看不到。你可以随时在系统“设置 › 有没有 › 位置”中关闭定位，其他功能不受影响。</p>
+    </section>
+
+    <section>
       <h2>网络请求</h2>
       <p>为了把不同货币的价格换算成一个总价，本应用每天最多一次从 <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>（open.er-api.com）下载公开的汇率表。这个请求不包含你的任何数据；和所有网络请求一样，对方服务器会看到你的 IP 地址。</p>
-      <p>除此之外，本应用只与 Apple 的 iCloud 和 App Store 通信。</p>
+      <p>除此之外，本应用只与 Apple 的服务通信：iCloud、App Store，以及显示地图时的 Apple 地图。</p>
     </section>
 
     <section>
@@ -95,7 +101,7 @@
     <section>
       <h2>Where your data is stored</h2>
       <ul>
-        <li><strong>On your device</strong>: items, folders, tags, photos and their recognition results, and settings such as your default currency.</li>
+        <li><strong>On your device</strong>: items, folders, tags, photos and their recognition results, where each item was added, and settings such as your default currency.</li>
         <li><strong>In your own iCloud</strong>: if your device is signed in to iCloud, your item data is synced through Apple’s CloudKit to the private database of your iCloud account, so it is available on your other devices. Apple holds this data under its own privacy policy; the developer cannot access it.</li>
       </ul>
       <p>Deleting the App removes the data on your device. To delete the data in iCloud, go to Settings › Apple Account › iCloud › Manage Account Storage.</p>
@@ -107,9 +113,15 @@
     </section>
 
     <section>
+      <h2>Location</h2>
+      <p>When you add an item, the App records where it was added so it can be shown on a map. If you chose a photo from your library that carries a location, that location is used; otherwise, if you allow location access while using the App, your approximate location at the time (to about 100 meters) is used. The App only takes a one-time location reading when you add an item; it never tracks you continuously or in the background.</p>
+      <p>Like your other item data, locations are stored only on your device and in your own iCloud private database; the developer cannot see them. You can turn off location access at any time in Settings › HaveIt › Location without affecting any other feature.</p>
+    </section>
+
+    <section>
       <h2>Network requests</h2>
       <p>To add up prices in different currencies, the App downloads a public exchange-rate table from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> (open.er-api.com) at most once a day. The request contains none of your data; as with any network request, that server sees your IP address.</p>
-      <p>Apart from this, the App communicates only with Apple’s iCloud and the App Store.</p>
+      <p>Apart from this, the App communicates only with Apple services: iCloud, the App Store, and Apple Maps when showing the map.</p>
     </section>
 
     <section>
